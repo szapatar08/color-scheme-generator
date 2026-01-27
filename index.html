@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Color Scheme Generator</title>
+        <script src="js/scripts.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body>
+        <header>
+            <form class="w-screen flex justify-around gap-2 p-4 items-center">
+                <input
+                    type="color"
+                    name="color"
+                    id="color"
+                    class="h-12 min-w-12"
+                />
+                <select
+                    name="type"
+                    id="type"
+                    class="border border-gray-400 rounded h-12 px-4 w-full"
+                >
+                    <option value="monochrome">Monochrome</option>
+                    <option value="monochrome-dark">Monochrome-dark</option>
+                    <option value="monochrome-light">Monochrome-light</option>
+                    <option value="analogic">Analogic</option>
+                    <option value="complement">Complement</option>
+                    <option value="analogic-complement">
+                        Analogic-complement
+                    </option>
+                    <option value="triad">Triad</option>
+                </select>
+                <button
+                    type="submit"
+                    class="border border-gray-400 rounded h-12 text-xs px-2"
+                >
+                    Get color scheme
+                </button>
+            </form>
+        </header>
+        <main>
+            <section>
+                <article></article>
+                <p>#000</p>
+            </section>
+            <section>
+                <article></article>
+                <p>#000</p>
+            </section>
+            <section>
+                <article></article>
+                <p>#000</p>
+            </section>
+            <section>
+                <article></article>
+                <p>#000</p>
+            </section>
+            <section>
+                <article></article>
+                <p>#000</p>
+            </section>
+        </main>
+    </body>
+</html>
