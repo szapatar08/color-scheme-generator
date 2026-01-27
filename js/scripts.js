@@ -7,11 +7,10 @@ $("form").addEventListener("submit", async (e) => {
   const mainColor = $("#color").value.substring(1);
   const type = $("#type").value;
   const colorsArray = await colors(type, mainColor);
-  $(`#color-0`).style.backgroundColor = colorsArray[0].hex.value;
-  $(`#color-1`).style.backgroundColor = colorsArray[1].hex.value;
-  $(`#color-2`).style.backgroundColor = colorsArray[2].hex.value;
-  $(`#color-3`).style.backgroundColor = colorsArray[3].hex.value;
-  $(`#color-4`).style.backgroundColor = colorsArray[4].hex.value;
+  colorsArray.forEach((color, i) => {
+    $(`#color-${i}`).style.backgroundColor = color.hex.value;
+    $(`#text-${i}`).textContent = color.hex.value;
+  });
 });
 
 async function colors(mode, hex) {
