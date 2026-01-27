@@ -7,9 +7,11 @@
         <script src="js/scripts.js" defer></script>
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     </head>
-    <body>
+    <body class="bg-[#d9d9d9]">
         <header>
-            <form class="w-screen flex justify-around gap-2 p-4 items-center">
+            <form
+                class="w-screen flex justify-around gap-2 p-4 items-center max-w-[1500px] mx-auto"
+            >
                 <input
                     type="color"
                     name="color"
@@ -19,7 +21,7 @@
                 <select
                     name="type"
                     id="type"
-                    class="border border-gray-400 rounded h-12 px-4 w-full"
+                    class="border border-gray-500 rounded h-12 px-4 w-full lg:text-lg"
                 >
                     <option value="monochrome">Monochrome</option>
                     <option value="monochrome-dark">Monochrome-dark</option>
@@ -33,32 +35,34 @@
                 </select>
                 <button
                     type="submit"
-                    class="border border-gray-400 rounded h-12 text-xs px-2"
+                    class="border border-gray-500 rounded h-12 text-xs px-2 cursor-pointer hover:bg-[#d9d9d9] lg:text-lg lg:w-[220px]"
                 >
                     Get color scheme
                 </button>
             </form>
         </header>
-        <main>
-            <section>
-                <article></article>
-                <p>#000</p>
+        <main
+            class="flex justify-around text-center mt-4 max-w-[1500px] mx-auto"
+        >
+            <section class="w-[25%]">
+                <article class="bg-[#000] h-[80vh] w-full"></article>
+                <p class="mt-8 uppercase">#000</p>
             </section>
-            <section>
-                <article></article>
-                <p>#000</p>
+            <section class="w-[25%]">
+                <article class="bg-[#fff] h-[80vh] w-full"></article>
+                <p class="mt-8 uppercase">#fff</p>
             </section>
-            <section>
-                <article></article>
-                <p>#000</p>
+            <section class="w-[25%]">
+                <article class="bg-[#000] h-[80vh] w-full"></article>
+                <p class="mt-8 uppercase">#000</p>
             </section>
-            <section>
-                <article></article>
-                <p>#000</p>
+            <section class="w-[25%]">
+                <article class="bg-[#fff] h-[80vh] w-full"></article>
+                <p class="mt-8 uppercase">#fff</p>
             </section>
-            <section>
-                <article></article>
-                <p>#000</p>
+            <section class="w-[25%]">
+                <article class="bg-[#000] h-[80vh] w-full"></article>
+                <p class="mt-8 uppercase">#000</p>
             </section>
         </main>
     </body>
