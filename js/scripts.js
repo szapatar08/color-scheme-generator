@@ -17,6 +17,8 @@ $("form").addEventListener("submit", async (e) => {
 $("main").addEventListener("click", (e) => {
   if (e.target.dataset.color) {
     navigator.clipboard.writeText(e.target.dataset.color);
+    $("#copy-modal").classList.remove("hidden");
+    setTimeout(() => $("#copy-modal").classList.add("hidden"), 1000);
   }
 });
 
