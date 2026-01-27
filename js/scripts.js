@@ -9,8 +9,15 @@ $("form").addEventListener("submit", async (e) => {
   const colorsArray = await colors(type, mainColor);
   colorsArray.forEach((color, i) => {
     $(`#color-${i}`).style.backgroundColor = color.hex.value;
+    $(`#color-${i}`).dataset.color = color.hex.value;
     $(`#text-${i}`).textContent = color.hex.value;
   });
+});
+
+$("main").addEventListener("click", (e) => {
+  if (e.target.dataset.color) {
+    navigator.clipboard.writeText(e.target.dataset.color);
+  }
 });
 
 async function colors(mode, hex) {
